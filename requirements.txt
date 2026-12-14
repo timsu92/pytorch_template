@@ -341,9 +341,9 @@ numpy==2.4.4 ; python_full_version >= '3.11' \
     #   matplotlib
     #   opencv-python
     #   torchvision
-nvidia-cublas-cu12==12.9.3.13 ; sys_platform == 'linux' \
-    --hash=sha256:918a8781956115d34b1db49e0e7b7befba8d101661c4b560ed4d42e0e17bebc3 \
-    --hash=sha256:d7d51055f161b317c7105ddaae90e71eda059026074ffef93cf7cde2886bfe72
+nvidia-cublas-cu12==12.8.4.1 ; sys_platform == 'linux' \
+    --hash=sha256:8ac4e771d5a348c551b2a426eda6193c19aa630236b418086020df5ba9667142 \
+    --hash=sha256:b86f6dd8935884615a0683b663891d43781b819ac4f2ba2b0c9604676af346d0
     # via
     #   cuda-toolkit
     #   nvidia-cudnn-cu12
